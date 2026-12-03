@@ -1,3 +1,5 @@
+[![proxys.app: Proxy Móvel brasileiro dedicado](assets/banner.png)](https://proxys.app)
+
 # proxys.app: exemplos de uso do Proxy Móvel e da API
 
 [English](README.en.md)
